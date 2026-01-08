@@ -1,0 +1,57 @@
+*{
+   margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.caption{
+    margin: 0 auto;
+    background-color: blue;
+    width: min(60rem, 95%);
+}
+
+.para{
+    margin: 0 auto;
+    font-size: clamp(1rem, 4vw, 4rem);
+    color: #ffffff;
+    text-align: center;
+    padding-left: 20;
+    margin-bottom: 0.1rem;
+}
+
+.whole{
+    width: min(60rem, 95%);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+    background-color: yellow;
+    padding: 1rem;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.gold img{
+    width: clamp(15rem, 33vw, 35rem);
+}
+
+
+
+.price{
+    justify-content: center;
+    text-align: center;
+    color: black;
+}
+
+.portable{
+    margin: 0 auto;
+    margin-bottom: 3rem;
+    font-size: 1.5rem;
+    justify-content: center;
+    text-align: center;
+    background-color: blue;
+    width: min(60rem, 95%);
+    color: #ffffff;
+}
+    
